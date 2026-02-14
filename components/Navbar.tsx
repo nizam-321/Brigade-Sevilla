@@ -50,18 +50,17 @@ export default function Navbar() {
         </nav>
 
         {/* Hamburger */}
-      <button
-  title="menu"
-  onClick={() => setOpen(!open)}
-  className="lg:hidden p-2"
->
-  {open ? (
-    < MdOutlineClose  className="w-7 h-7 text-black" />
-  ) : (
-    <FiMenu className="w-7 h-7 text-black" />
-  )}
-</button>
-
+        <button
+          title="menu"
+          onClick={() => setOpen(!open)}
+          className="lg:hidden p-2"
+        >
+          {open ? (
+            <MdOutlineClose className="w-7 h-7 text-black" />
+          ) : (
+            <FiMenu className="w-7 h-7 text-black" />
+          )}
+        </button>
       </div>
 
       {/* Mobile Menu */}

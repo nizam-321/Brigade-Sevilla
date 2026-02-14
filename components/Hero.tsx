@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Button from "@/components/ui/Button";
 
-import { BookText } from "lucide-react";
+import { FaBook } from "react-icons/fa";
 
 export default function Hero() {
   return (
@@ -28,7 +28,7 @@ export default function Hero() {
         </p>
 
         <Button href="/contact" className="mt-6 font-bold">
-          <BookText className="w-5 h-5 font-bold" />
+          <FaBook  className="w-5 h-5 font-bold" />
           Download Brochure
         </Button>
       </div>

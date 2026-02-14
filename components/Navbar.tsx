@@ -4,6 +4,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 
+import { FiMenu } from "react-icons/fi";
+import { MdOutlineClose } from "react-icons/md";
+
 const navLinks = [
   { name: "Home", href: "/" },
   { name: "Price", href: "/price" },
@@ -47,22 +50,25 @@ export default function Navbar() {
         </nav>
 
         {/* Hamburger */}
-        <button
-          title="menu"
-          onClick={() => setOpen(!open)}
-          className="lg:hidden flex flex-col gap-1"
-        >
-          <span className="w-6 h-[2px] bg-black"></span>
-          <span className="w-6 h-[2px] bg-black"></span>
-          <span className="w-6 h-[2px] bg-black"></span>
-        </button>
+      <button
+  title="menu"
+  onClick={() => setOpen(!open)}
+  className="lg:hidden p-2"
+>
+  {open ? (
+    < MdOutlineClose  className="w-7 h-7 text-black" />
+  ) : (
+    <FiMenu className="w-7 h-7 text-black" />
+  )}
+</button>
+
       </div>
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden overflow-hidden transition-all duration-500 ease-in-out ${
-          open ? "max-h-screen" : "max-h-0"
-        }`}
+        className={`lg:hidden absolute top-16 left-0 w-full bg-white transition-all duration-500 ease-in-out ${
+          open ? "scale-y-100 opacity-100" : "scale-y-0 opacity-0"
+        } origin-top overflow-hidden z-50`}
       >
         <div className="flex flex-col p-0 items-center gap-4 bg-white">
           {navLinks.map((link) => (

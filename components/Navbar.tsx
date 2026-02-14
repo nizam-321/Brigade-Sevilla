@@ -23,7 +23,7 @@ export default function Navbar() {
         {/* Logo */}
         <Link
           href="/"
-          className="font-roboto text-[29px] md:text-[32px] lg:text-[36px] font-semibold text-black"
+          className="font-roboto text-[29px] md:text-[32px] lg:text-[34px] font-semibold text-black"
         >
           Brigade Sevilla
         </Link>

@@ -14,9 +14,8 @@ export default function Text({
       className={
       `font-sans
         font-normal
-        text-[12px]
-        md:text-[14px]
-        lg:text-[17px]
+        text-[16px]
+        md:text-[17px]
         leading-relaxed
         text-black
         ${className}`

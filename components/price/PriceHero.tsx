@@ -1,4 +1,5 @@
 import PriceCards from "@/components/price/PriceCards";
+import CostingDetails from "@/components/price/CostingDetails";
 export default function PriceHero() {
   return (
     <>
@@ -21,6 +22,7 @@ export default function PriceHero() {
           in a fast-growing Bangalore location.
         </p>
         <PriceCards />
+        <CostingDetails />
       </div>
     </section>
     </>

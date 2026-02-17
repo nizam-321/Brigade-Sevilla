@@ -13,25 +13,25 @@ const priceData = [
   },
    {
     title: "3 BHK + 2T",
-    size: "Size: 1380 – 1445 sq.ft.",
+    size: "1380 – 1445 sq.ft.",
     price: "₹ 1.74 Cr Onwards*",
   },
   {
     title: "3 BHK + 3T",
     size: "1720 – 1750 sq.ft.",
-    price: "Price: ₹ 2.11 Cr Onwards*",
+    price: "₹ 2.11 Cr Onwards*",
   },
     {
     title: "3 BHK + 3T",
     size: "1990 – 2010 sq.ft.",
-    price: "₹Price: ₹ 2.54 Cr Onwards*",
+    price: "₹ 2.54 Cr Onwards*",
   },
 
 ];
 
 export default function PriceCards() {
   return (
-<section className="max-w-6xl mx-auto px-4 py-12">
+<section className="max-w-6xl mx-auto py-8">
   <div className="flex flex-wrap justify-center gap-10">
     {priceData.map((item, i) => (
       <PriceCard key={i} {...item} />

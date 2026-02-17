@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import Overview from "@/components/Overview";
 import Description from "@/components/Description/Description";
+import KeyFeatures from "@/components/KeyFeatures";
 export default function Home() {
   return (
    <>
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Overview />
       <Description />
+      <KeyFeatures />
     </main>
    </>
   );

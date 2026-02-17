@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export default function Description() {
   return (
-    <section className="w-full py-[30px]">
+    <section className="w-full py-[30px] mb-8">
       <div className="max-w-[1200px] mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-10 lg:gap-12">
           
@@ -52,7 +52,7 @@ export default function Description() {
           </div>
 
           {/* RIGHT IMAGES */}
-          <div className="relative w-full lg:w-2/5 min-h-[400px] lg:min-h-[500px] flex justify-center lg:justify-end mt-[30px] lg:mt-0">
+          <div className="relative w-full lg:w-2/5 min-h-[400px] lg:min-h-[320px] flex justify-center lg:justify-end mt-[30px] lg:mt-0">
             {/* Main Image */}
             <div className="relative w-full max-w-[360px] lg:max-w-[360px] h-[220px] lg:h-[250px] rounded-[25px] overflow-hidden shadow-[0px_5px_10px_0px_rgba(0,0,0,0.5)]">
               <Image

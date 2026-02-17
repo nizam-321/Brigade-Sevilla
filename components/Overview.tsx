@@ -91,7 +91,7 @@ export default function Overview() {
   ];
 
   return (
-    <section className="w-full min-h-90 flex items-center mt-8 mb-30">
+    <section className="w-full min-h-90 flex items-center mt-8 mb-4">
       <div className="max-w-6xl mx-auto px-4 w-full">
         <div className="text-center mb-6">
           <Heading>Brigade Sevilla Overview</Heading>

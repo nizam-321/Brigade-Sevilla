@@ -30,7 +30,7 @@ export default function RootLayout({
       <body className={roboto.className}>
         <Navbar />
         {children}
-        <div className="fixed bottom-0 left-0 w-full bg-white shadow-md z-50">
+        <div className="fixed bottom-0 left-0 w-full bg-black/30 shadow-lg z-50">
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row justify-center gap-3 p-3">
             <Button
               className="flex-1 sm:flex-none font-roboto p-0 bg-blue-500 text-white 

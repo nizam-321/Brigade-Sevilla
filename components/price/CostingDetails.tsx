@@ -5,9 +5,9 @@ export default function CostingDetails() {
   return (
     <section className="max-w-6xl mx-auto text-center">
 
-      <h2 className="font-roboto  text-[22px] sm:text-[26px] md:text-[30px] font-semibold text-white underline">
-        Complete Costing Details
-      </h2>
+     <h2 className="font-roboto text-[30px] sm:text-[26px] md:text-[30px] font-semibold text-white underline text-center mt-2 mb-4 leading-none">
+  Complete Costing Details
+   </h2>
 
       <div className="mt-4 flex justify-center">
         <Image

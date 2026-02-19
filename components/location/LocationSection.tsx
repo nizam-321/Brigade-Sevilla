@@ -1,0 +1,48 @@
+import { Open_Sans } from "next/font/google";
+import { FaLocationArrow } from "react-icons/fa";
+
+const openSans = Open_Sans({
+  subsets: ["latin"],
+  weight: ["400"],
+});
+
+export default function LocationSection() {
+  return (
+    <section className="max-w-6xl mx-auto px-4 py-4">
+
+      {/* Heading */}
+      <h2 className="text-center font-roboto font-bold text-[34px] md:text-[42px] text-black">
+        Brigade Sevilla Location
+      </h2>
+
+      {/* Description */}
+      <p
+        className={`${openSans.className} mt-6 text-center text-[17px] leading-[26px] text-black`}
+      >
+        The location of Brigade Sevilla at Budigere Cross, Bangalore offers an
+        ideal blend of connectivity and peaceful living. Situated in a rapidly
+        developing residential corridor, the project enjoys seamless access to
+        Whitefield, KR Puram, Old Madras Road, and key employment hubs.
+      </p>
+
+      {/* Map */}
+      <div className="mt-8">
+        <iframe
+          src="https://maps.google.com/maps?q=Brigade%20Sevilla&t=m&z=14&output=embed&iwloc=near"
+          title="Brigade Sevilla Location"
+          className="w-full h-[350px] md:h-[515px] rounded-md"
+          loading="lazy"
+        />
+      </div>
+
+      {/* Button */}
+      <div className="mt-8 text-center">
+        <button className="bg-[#FFDF00] text-black font-manrope font-extrabold text-[18px] border border-black rounded-[7px] px-6 py-3 inline-flex items-center gap-2">
+          <FaLocationArrow size={18} />
+          Book Free Site Visit
+        </button>
+      </div>
+
+    </section>
+  );
+}

@@ -44,13 +44,13 @@ const faqData = [
   },
 ];
 
-export default function FAQ() {
+export default function FAQ({className, headingColor }: { className?: string; headingColor?: string; }) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
-    <section className="bg-[#006CB6] py-10">
+    <section className={` py-10 ${className || "bg-[#006CB6]"}`}>
       <div className="max-w-6xl mx-auto px-4">
-        <h3 className="text-center font-roboto font-bold text-[28px] md:text-[36px] lg:text-[42px] text-white">
+        <h3 className={`text-center font-roboto font-bold text-[28px] md:text-[36px] lg:text-[42px] ${headingColor || "text-white"}`}>
           Frequently Asked Questions
         </h3>
 

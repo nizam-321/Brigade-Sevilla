@@ -10,7 +10,7 @@ const openSans = Open_Sans({
 
 export default function BangaloreIntro() {
   return (
-    <section className="py-8">
+    <section className="py-8 mb-6">
       <div className="max-w-6xl mx-auto px-4">
 
         <h2 className="text-center font-roboto font-bold  text-[28px] md:text-[36px] lg:text-[42px] text-black">

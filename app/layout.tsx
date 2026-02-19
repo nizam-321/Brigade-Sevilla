@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { Roboto } from "next/font/google";
-
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/common/Footer";
 import Button from "@/components/ui/Button";
 import { FaRegEnvelope } from "react-icons/fa";
 import { FaBook } from "react-icons/fa";
@@ -30,6 +30,7 @@ export default function RootLayout({
       <body className={roboto.className}>
         <Navbar />
         {children}
+        <Footer />
         <div className="fixed bottom-0 left-0 w-full bg-black/30 shadow-lg z-50">
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row justify-center gap-3 p-3">
             <Button

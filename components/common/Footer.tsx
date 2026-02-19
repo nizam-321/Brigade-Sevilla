@@ -10,7 +10,7 @@ const footerLinks = [
 
 export default function Footer() {
   return (
-    <footer className=" mt-10">
+    <footer>
 
       {/* Top Links */}
       <nav className="mx-auto bg-black text-white  px-4 py-6 flex flex-wrap justify-center gap-6 text-sm">

@@ -19,10 +19,7 @@ export default function LocationSection() {
       <p
         className={`${openSans.className} mt-6 text-center text-[17px] leading-[26px] text-black`}
       >
-        The location of Brigade Sevilla at Budigere Cross, Bangalore offers an
-        ideal blend of connectivity and peaceful living. Situated in a rapidly
-        developing residential corridor, the project enjoys seamless access to
-        Whitefield, KR Puram, Old Madras Road, and key employment hubs.
+        The location of Brigade Sevilla at Budigere Cross, Bangalore offers an ideal blend of connectivity and peaceful living. Situated in a rapidly developing residential corridor, the project enjoys seamless access to Whitefield, KR Puram, Old Madras Road, and key employment hubs. The surrounding area is well supported by established social infrastructure including schools, hospitals, shopping destinations, and daily conveniences. With excellent road connectivity and growing infrastructure, Brigade Sevilla’s location ensures ease of travel while providing a calm and comfortable environment for everyday living..
       </p>
 
       {/* Map */}

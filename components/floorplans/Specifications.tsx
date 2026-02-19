@@ -73,7 +73,7 @@ export default function Specifications() {
       <div className="mt-4 bg-[#006CB6] rounded-[15px] p-6 md:p-10">
 
         {/* Tabs */}
-        <div className="flex flex-wrap gap-3 justify-center mb-8 ">
+        <div className="flex flex-wrap gap-3 justify-center mb-8">
           {tabs.map((tab, index) => (
             <button
               key={index}

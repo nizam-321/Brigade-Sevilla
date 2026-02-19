@@ -1,13 +1,20 @@
+"use client";
+
 import Image from "next/image";
 import Button from "@/components/ui/Button";
-
 import { FaBook } from "react-icons/fa";
+import { useModal } from "@/components/common/ModalProvider";
 
 export default function Hero() {
+  const { openModal } = useModal();
+
+  const handleOpen = () => {
+    openModal("Download Now", <FaBook className="w-4 h-4" />);
+  };
+
   return (
-    <section
-      className="relative w-full h-[50vh] sm:h-[60vh] md:h-[70vh] lg:h-[75vh]  flex items-center justify-center text-center"
-    >
+    <section className="relative w-full h-[50vh] sm:h-[60vh] md:h-[70vh] lg:h-[75vh] flex items-center justify-center text-center">
+
       <div className="absolute inset-0 bg-black/70 z-10"></div>
 
       <Image
@@ -27,8 +34,8 @@ export default function Hero() {
           Premium 1, 2 & 3 BHK Apartments in Budigere Cross, Bangalore
         </p>
 
-        <Button href="/contact" className="mt-6 font-bold">
-          <FaBook  className="w-5 h-5 font-bold" />
+        <Button onClick={handleOpen} className="mt-6 font-bold">
+          <FaBook className="w-5 h-5" />
           Download Brochure
         </Button>
       </div>

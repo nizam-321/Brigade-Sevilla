@@ -7,6 +7,8 @@ import Button from "@/components/ui/Button";
 import { FaRegEnvelope } from "react-icons/fa";
 import { FaBook } from "react-icons/fa";
 
+import ModalProvider from "@/components/common/ModalProvider";
+
 const roboto = Roboto({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
@@ -28,6 +30,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body className={roboto.className}>
+        <ModalProvider>
         <Navbar />
         {children}
         <Footer />
@@ -51,6 +54,7 @@ export default function RootLayout({
             </Button>
           </div>
         </div>
+        </ModalProvider>
       </body>
     </html>
   );

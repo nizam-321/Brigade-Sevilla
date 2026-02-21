@@ -2,19 +2,18 @@
 
 import Image from "next/image";
 import Button from "@/components/ui/Button";
-import { FaBook } from "react-icons/fa";
+import { FaBook, FaFileDownload } from "react-icons/fa";
 import { useModal } from "@/components/common/ModalProvider";
 
 export default function Hero() {
   const { openModal } = useModal();
 
   const handleOpen = () => {
-    openModal("Download Now", <FaBook className="w-4 h-4" />);
+    openModal("Download Now", <FaFileDownload className="w-4 h-4" />, "form", "Download Project Brochure");
   };
 
   return (
     <section className="relative w-full h-[50vh] sm:h-[60vh] md:h-[70vh] lg:h-[75vh] flex items-center justify-center text-center">
-
       <div className="absolute inset-0 bg-black/70 z-10"></div>
 
       <Image

@@ -1,11 +1,12 @@
 "use client";
-
 import Image from "next/image";
 import { Open_Sans } from "next/font/google";
+import { useModal } from "@/components/common/ModalProvider";
+import { FaFileDownload } from "react-icons/fa";
 
 const openSans = Open_Sans({
   subsets: ["latin"],
-  weight: ["400"], 
+  weight: ["400"],
   fallback: ["sans-serif"],
 });
 
@@ -25,14 +26,35 @@ const plans = [
 ];
 
 export default function MasterPlanSection() {
+  const { openModal } = useModal();
+
+  const handleOpenForm = () => {
+    openModal(
+      "Download Now",
+      <FaFileDownload className="w-4 h-4" />,
+      "form",
+      "Download Master Plan"
+    );
+  };
+
   return (
     <section className="max-w-6xl mx-auto px-4 py-4">
       <h2 className="text-center font-roboto font-bold text-[28px] md:text-[36px] lg:text-[42px]">
         Brigade Sevilla Master Plan & Floor Plans
       </h2>
 
-      <p className={`mt-2 text-center ${openSans.className}  text-[17px] leading-[26px]`}>
-        The Brigade Sevilla master plan and floor plans are thoughtfully designed to offer a perfect blend of comfort, space, and modern living at Budigere Cross, Bangalore. The is planned with well-laid-out towers, open spaces, and efficient internal circulation to ensure privacy and convenience for residents. The floor plans are expected to focus on smart space utilization, natural ventilation, and ample daylight, creating homes that support relaxed living and everyday comfort. With careful attention to design and functionality, Brigade Sevilla aims to deliver a well-balanced lifestyle within a peaceful yet well-connected location.
+      <p
+        className={`mt-2 text-center ${openSans.className} text-[17px] leading-[26px]`}
+      >
+        The Brigade Sevilla master plan and floor plans are thoughtfully designed
+        to offer a perfect blend of comfort, space, and modern living at Budigere
+        Cross, Bangalore. The is planned with well-laid-out towers, open spaces,
+        and efficient internal circulation to ensure privacy and convenience for
+        residents. The floor plans are expected to focus on smart space
+        utilization, natural ventilation, and ample daylight, creating homes that
+        support relaxed living and everyday comfort. With careful attention to
+        design and functionality, Brigade Sevilla aims to deliver a well-balanced
+        lifestyle within a peaceful yet well-connected location.
       </p>
 
       <div className="mt-10 grid md:grid-cols-2 lg:grid-cols-3 gap-10">
@@ -50,11 +72,13 @@ export default function MasterPlanSection() {
                   className="object-cover blur-[2px]"
                 />
 
-                {/* overlay for hover dark effect */}
-                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors transform  duration-1500 ease-in-out"></div>
+                <div className="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors transform duration-1500 ease-in-out"></div>
 
                 <div className="absolute inset-0 flex justify-center items-center">
-                  <button className="bg-[#FFDF00] border-2 border-black px-6 py-2 font-bold text-black">
+                  <button
+                    onClick={handleOpenForm}
+                    className="bg-[#FFDF00] border-2 border-black px-6 py-2 font-bold text-black"
+                  >
                     View Plan
                   </button>
                 </div>

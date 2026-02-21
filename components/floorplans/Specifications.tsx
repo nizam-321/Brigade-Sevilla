@@ -1,9 +1,9 @@
 "use client";
 import Image from "next/image";
-
 import { useState } from "react";
-import { FaCheck, FaBook } from "react-icons/fa";
-
+import { FaCheck } from "react-icons/fa";
+import { FaPlay } from "react-icons/fa6";
+import { useModal } from "@/components/common/ModalProvider";
 
 const tabs = [
   {
@@ -60,19 +60,24 @@ const tabs = [
 
 export default function Specifications() {
   const [activeTab, setActiveTab] = useState(0);
+  const { openModal } = useModal();
+
+  const handleOpenForm = () => {
+    openModal(
+      "Get Details",
+      <FaPlay className="w-4 h-4" />,
+      "form",
+      "Get Complete Project Details"
+    );
+  };
 
   return (
     <section className="max-w-6xl mx-auto px-4 py-12">
-
-      {/* Heading */}
       <h2 className="text-center font-roboto font-bold text-[28px] md:text-[36px] lg:text-[42px] text-black">
         Brigade Sevilla Specifications
       </h2>
 
-      {/* Blue Container */}
       <div className="mt-4 bg-[#006CB6] rounded-[15px] p-6 md:p-10">
-
-        {/* Tabs */}
         <div className="flex flex-wrap gap-3 justify-center mb-8">
           {tabs.map((tab, index) => (
             <button
@@ -90,12 +95,8 @@ export default function Specifications() {
           ))}
         </div>
 
-        {/* Content Layout */}
         <div className="grid md:grid-cols-2 gap-10 items-center">
-
-          {/* Left Content */}
           <div>
-
             <h3 className="text-white font-roboto text-[24px] font-semibold underline mb-4">
               {tabs[activeTab].name}
             </h3>
@@ -109,27 +110,25 @@ export default function Specifications() {
               ))}
             </ul>
 
-          <button className="mt-6 bg-[#FFDF00] text-black font-roboto font-extrabold text-[18px] border border-black rounded-[7px] px-5 py-2 flex items-center gap-2">
-  <FaBook className="w-5 h-5" />
-  Get Complete Details
-</button>
-
+            <button
+              onClick={handleOpenForm}
+              className="mt-6 bg-[#FFDF00] text-black font-roboto font-extrabold text-[18px] border border-black rounded-[7px] px-5 py-2 flex items-center gap-2"
+            >
+              <FaPlay className="w-5 h-5" />
+              Get Complete Details
+            </button>
           </div>
 
-          {/* Right Image */}
           <div>
             <Image
               src={tabs[activeTab].image}
               alt={tabs[activeTab].name}
-             width={600}
-             height={400}
-
+              width={600}
+              height={400}
               className="w-full rounded-[10px]"
             />
           </div>
-
         </div>
-
       </div>
     </section>
   );
